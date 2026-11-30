@@ -17,4 +17,4 @@ num_str = "100"
 num_int = int(num_str)
 print(num_int+50)
 price = "19.9"
-print(float(price)*2)
+print(float(price)*2)#111111
