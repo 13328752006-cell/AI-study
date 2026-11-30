@@ -1,0 +1,13 @@
+# Python 运行生成的文件
+__pycache__/
+*.pyc
+
+# 练习脚本运行时生成的数据文件
+students.txt
+note.txt
+note_upper.txt
+test.json
+data.json
+
+# 其他文档
+*.docx
