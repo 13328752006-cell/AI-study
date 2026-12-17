@@ -4,14 +4,31 @@ student =[
  {"姓名":"小红","成绩":70}
 ]
 def add_student():
-  name = input("姓名：").strip()
-  score = input("成绩:").strip()
-  try:
-    score = int(score)
-  except ValueError:
-    print("成绩必须是数字，添加失败")
-    return
-  student.append({"姓名":name,"成绩":score})
+    name = input("姓名：").strip()
+
+    if not name:
+        print("姓名不能为空")
+        return
+
+    for s in student:
+        if s["姓名"] == name:
+            print("该学生已经存在")
+            return
+
+    score_text = input("成绩：").strip()
+
+    try:
+        score = int(score_text)
+    except ValueError:
+        print("成绩必须是整数")
+        return
+
+    if score < 0 or score > 100:
+        print("成绩必须在 0—100 之间")
+        return
+
+    student.append({"姓名": name, "成绩": score})
+    print("添加成功")
 def show_all():
   if len(student) == 0:
     print("表内无信息")
