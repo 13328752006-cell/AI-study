@@ -1,0 +1,24 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "运行当前 SQL 文件",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "C:\\Users\\28578\\Documents\\Codex\\2026-12-02\\wen\\outputs\\sql_learning\\run_sql.py",
+        "${file}"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}
